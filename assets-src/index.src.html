@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kactus pastelaria · Brazilian pastel and coxinha on Ormond Quay, Dublin 7</title>
+<meta name="description" content="Kactus is a Brazilian pastelaria at 5 Ormond Quay Upper, Dublin 7: pastel, coxinha, empada, açaí and dessert pots. Open every day, 2pm to 10pm. Order for pickup on WhatsApp.">
+{{ROBOTS}}
+<link rel="canonical" href="{{SITE}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F5852A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:site_name" content="Kactus pastelaria">
+<meta property="og:title" content="Kactus pastelaria · Brazilian pastel on Ormond Quay">
+<meta property="og:description" content="Pastel, coxinha, açaí and dessert pots. Every day, 2pm to 10pm, 5 Ormond Quay Upper, Dublin 7.">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og-image.jpg?v={{OG_VER}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Restaurant",
+ "name": "Kactus pastelaria",
+ "description": "Brazilian pastelaria: pastel, coxinha, empada, açaí and dessert pots.",
+ "servesCuisine": "Brazilian",
+ "url": "{{SITE}}",
+ "image": "{{SITE}}og-image.jpg",
+ "telephone": "+353 83 093 0127",
+ "address": {"@type": "PostalAddress", "streetAddress": "5 Ormond Quay Upper", "addressLocality": "Dublin", "postalCode": "D07 N8XT", "addressCountry": "IE"},
+ "geo": {"@type": "GeoCoordinates", "latitude": 53.3461324, "longitude": -6.2686217},
+ "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "14:00", "closes": "22:00"}],
+ "sameAs": ["https://www.instagram.com/kactuspastelaria/"]
+}
+</script>
+<style>
+:root{
+ --laranja:#F5852A; --laranja-2:#FFA54F; --laranja-esc:#D9661A;
+ --marrom:#6A2C0C; --marrom-esc:#3B1603; --pedra:#A2512A;
+ --verde:#76AE3E; --verde-esc:#3F6E22; --sol:#FFD23F;
+ --creme:#FFF4E2; --creme-2:#FBE6C6; --kraft:#C99459; --kraft-esc:#A7733C;
+ --tit:"Lilita One", "Arial Rounded MT Bold", system-ui, sans-serif;
+ --txt:"Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+ --raio:22px; --sombra:0 14px 34px -14px rgba(59,22,3,.45);
+ --larg:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--txt);font-size:17.5px;line-height:1.6;color:var(--marrom-esc);background:var(--creme);word-spacing:.02em;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--marrom-esc);outline-offset:3px;border-radius:8px}
+.wrap{width:min(var(--larg),100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--tit);font-weight:400;line-height:1.08;letter-spacing:.005em;color:var(--marrom)}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+h3{font-size:1.45rem}
+.olho{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;color:var(--verde-esc);margin-bottom:10px}
+.olho::before{content:"";width:14px;height:18px;background:var(--verde);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;clip-path:path("M7 0 C9 4 14 8 14 12 A7 7 0 0 1 0 12 C0 8 5 4 7 0Z")}
+.lead{font-size:1.12rem;max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;border:0;cursor:pointer;font-weight:600;font-size:1.02rem;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-verde{background:var(--verde-esc);color:#fff;box-shadow:0 6px 0 #284a14}
+.btn-verde:hover{box-shadow:0 8px 0 #284a14}
+.btn-marrom{background:var(--marrom);color:var(--creme);box-shadow:0 6px 0 var(--marrom-esc)}
+.btn-claro{background:var(--creme);color:var(--marrom);box-shadow:inset 0 0 0 2px var(--marrom)}
+.aviso{font-size:13.5px;line-height:1.45;margin-top:10px;opacity:.85}
+
+/* ===== topo ===== */
+.topo{position:sticky;top:0;z-index:50;background:rgba(255,244,226,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--marrom);}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.marca{display:block;width:150px;flex:none}
+.marca svg{width:100%;height:auto;display:block}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px}
+.nav a:hover{background:var(--creme-2)}
+.idioma{display:inline-flex;border:2px solid var(--marrom);border-radius:999px;overflow:hidden;flex:none}
+.idioma button{border:0;background:transparent;min-height:40px;min-width:46px;font-weight:700;cursor:pointer;font-size:.9rem}
+.idioma button[aria-pressed=true]{background:var(--marrom);color:var(--creme)}
+.panino{display:none;width:48px;height:48px;border:2px solid var(--marrom);border-radius:14px;background:var(--creme);cursor:pointer;align-items:center;justify-content:center}
+.panino span,.panino span::before,.panino span::after{display:block;width:22px;height:3px;background:var(--marrom);border-radius:3px;position:relative;transition:.25s}
+.panino span::before,.panino span::after{content:"";position:absolute;left:0}
+.panino span::before{top:-7px}.panino span::after{top:7px}
+.panino[aria-expanded=true] span{background:transparent}
+.panino[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}
+.panino[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+.dir{display:flex;align-items:center;gap:10px}
+
+/* ===== hero: o deserto ao vivo ===== */
+.hero{position:relative;overflow:hidden;color:var(--marrom-esc);--c1:#FFC277;--c2:#FFA54F;--c3:#F5852A;padding:34px 0 0;min-height:620px;display:flex;flex-direction:column}
+.hero.noite{--c1:#1E0F33;--c2:#4A1F3B;--c3:#7A3416;color:var(--creme)}
+.hero.noite h1,.hero.noite .lead{color:var(--creme)}
+.hero.noite .logo-grande{background:var(--laranja);border-radius:28px;padding:10px 16px 6px;box-shadow:0 6px 0 var(--marrom-esc)}
+.hero.tarde{--c1:#F98B57;--c2:#FFA54F;--c3:#F5852A}
+.ceu{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.ceu .st1{stop-color:var(--c1);transition:stop-color 1.2s}
+.ceu .st2{stop-color:var(--c2);transition:stop-color 1.2s}
+.ceu .st3{stop-color:var(--c3);transition:stop-color 1.2s}
+#sol{transition:transform 1.6s cubic-bezier(.3,.7,.3,1)}
+#lua,#estrelas{transition:opacity 1.2s}
+.nuvem{animation:vento 46s linear infinite}
+.nuvem.n2{animation-duration:64s;animation-delay:-30s}
+@keyframes vento{from{transform:translateX(-260px)}to{transform:translateX(1700px)}}
+.balanca{transform-box:fill-box;transform-origin:50% 100%;animation:balanca 5s ease-in-out infinite}
+@keyframes balanca{50%{transform:rotate(1.6deg)}}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center;flex:1;padding-bottom:110px}
+.hero-grid>*{min-width:0}
+.hero .logo-grande{width:min(420px,88%);margin-bottom:10px;filter:drop-shadow(0 4px 0 rgba(59,22,3,.12))}
+.hero .logo-grande svg{width:100%;height:auto;display:block}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);margin-bottom:14px;max-width:16ch}
+.hero .lead{margin-bottom:20px;font-weight:500}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--creme);color:var(--marrom-esc);border:2px solid var(--marrom);border-radius:999px;padding:8px 16px 8px 12px;font-weight:600;margin-bottom:20px;box-shadow:0 4px 0 var(--marrom)}
+.status .luz{width:12px;height:12px;border-radius:50%;background:#9a9a9a;flex:none}
+.status.aberto .luz{background:#2FA84F;box-shadow:0 0 0 0 rgba(47,168,79,.6);animation:pulso 2s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 10px rgba(47,168,79,0)}100%{box-shadow:0 0 0 0 rgba(47,168,79,0)}}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.selo{display:inline-flex;align-items:center;gap:8px;background:rgba(255,244,226,.85);color:var(--marrom-esc);border-radius:14px;padding:7px 12px;font-weight:600;font-size:.94rem}
+.selo b{font-family:var(--tit);font-weight:400;font-size:1.2rem;color:var(--marrom)}
+.estrelas-g{color:#E8A500;letter-spacing:1px}
+.foto-pastel{position:relative;justify-self:center;width:min(500px,90%)}
+.foto-pastel .moldura{position:relative;transform:rotate(-4deg);filter:drop-shadow(0 18px 22px rgba(59,22,3,.35));animation:flutua 6s ease-in-out infinite}
+@keyframes flutua{50%{transform:rotate(-2.5deg) translateY(-8px)}}
+.recorte{clip-path:url(#borda-pastel);background:#E9B25E}
+.foto-pastel img{width:100%;aspect-ratio:1150/840;object-fit:cover}
+.foto-pastel .brilho{position:absolute;inset:0;clip-path:url(#borda-pastel);background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);background-size:250% 100%;animation:brilho 5s ease-in-out infinite;pointer-events:none}
+@keyframes brilho{from{background-position:120% 0}60%,to{background-position:-60% 0}}
+.coxinha-voa{position:absolute;width:24%;right:-4%;bottom:-12%;transform:rotate(12deg);animation:voa 5s ease-in-out infinite;filter:drop-shadow(0 10px 10px rgba(59,22,3,.3))}
+.coxinha-voa img{clip-path:url(#gota);width:100%;aspect-ratio:250/330;object-fit:cover}
+@keyframes voa{50%{transform:rotate(4deg) translateY(-12px)}}
+.etiqueta{position:absolute;left:-4%;top:-6%;background:var(--sol);color:var(--marrom-esc);font-family:var(--tit);font-size:1.15rem;line-height:1.1;padding:12px 16px;border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;transform:rotate(-12deg);box-shadow:0 5px 0 var(--marrom)}
+.chao{position:absolute;left:0;right:0;bottom:0;z-index:1}
+
+/* faixa corrida */
+.faixa{background:var(--marrom);color:var(--creme);overflow:hidden;border-block:3px solid var(--marrom-esc)}
+.faixa .trilho{display:flex;gap:0;width:max-content;animation:corre 32s linear infinite}
+.faixa span{font-family:var(--tit);font-size:1.4rem;padding:12px 22px;white-space:nowrap;display:inline-flex;align-items:center;gap:22px}
+.faixa span::after{content:"";width:14px;height:18px;background:var(--verde);clip-path:path("M7 0 C9 4 14 8 14 12 A7 7 0 0 1 0 12 C0 8 5 4 7 0Z")}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.secao{padding:96px 0}
+
+/* Pastel 101 */
+.p101{background:var(--creme)}
+.p101-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.p101-grid>*{min-width:0}
+.palco{background:radial-gradient(circle at 50% 45%,#FFE2B5,var(--creme-2) 70%);border:3px solid var(--marrom);border-radius:32px;padding:24px 20px 22px;box-shadow:0 8px 0 var(--marrom)}
+.palco svg{width:100%;height:auto;display:block;overflow:visible}
+.puxar{display:flex;align-items:center;gap:14px;margin-top:10px}
+.puxar label{font-weight:600;white-space:nowrap}
+.puxar input{flex:1;min-width:0;accent-color:var(--verde-esc);height:44px}
+.dica{font-size:.95rem;margin-top:6px;color:var(--marrom)}
+.glossario{display:grid;gap:14px;margin-top:22px}
+.verbete{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:start;background:#fff;border-radius:18px;padding:14px 16px;border:2px solid var(--creme-2)}
+.verbete .ic{width:54px;height:54px;display:grid;place-items:center}
+.verbete .ic svg{width:48px;height:48px}
+.verbete b{font-family:var(--tit);font-weight:400;font-size:1.25rem;color:var(--marrom);display:block;line-height:1.2}
+.verbete i{font-style:normal;font-size:.9rem;color:var(--verde-esc);font-weight:600}
+.verbete p{font-size:1rem;margin-top:2px}
+
+/* balcão + saco */
+.balcao{background:var(--laranja);background-image:radial-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.6px);background-size:22px 22px}
+.balcao h2{color:var(--marrom-esc)}
+.balcao .lead{color:var(--marrom-esc)}
+.pedido-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;margin-top:38px;align-items:start}
+.pedido-grid>*{min-width:0}
+.itens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.item{background:var(--creme);border-radius:26px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 var(--marrom);border:2px solid var(--marrom);transition:transform .25s}
+.item:hover{transform:translateY(-3px) rotate(-.4deg)}
+.item .ft{border-radius:18px;overflow:hidden;aspect-ratio:16/11;background:var(--laranja-2)}
+.item .ft img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.item:hover .ft img{transform:scale(1.06)}
+.item .ft.pastel{clip-path:url(#borda-pastel);border-radius:0}
+.item .ft.gota{clip-path:path("M50 0 C70 30 100 45 100 70 A50 50 0 0 1 0 70 C0 45 30 30 50 0Z");aspect-ratio:auto;height:150px;width:110px;margin:0 auto;border-radius:0}
+.item h3{font-size:1.4rem}
+.item p{font-size:.98rem;line-height:1.5;flex:1}
+.item select{width:100%;min-width:0;appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236A2C0C' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center/12px;border:2px solid var(--marrom);border-radius:14px;min-height:46px;padding:8px 38px 8px 12px;font-weight:500}
+.chk{display:flex;align-items:center;gap:10px;font-weight:500;font-size:.98rem;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--verde-esc)}
+.passo{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--creme-2);border-radius:999px;padding:4px}
+.passo button{width:44px;height:44px;border-radius:50%;border:0;background:var(--marrom);color:var(--creme);font-size:1.5rem;line-height:1;cursor:pointer;font-weight:600}
+.passo button:disabled{opacity:.35;cursor:default}
+.passo output{font-family:var(--tit);font-size:1.4rem;min-width:2ch;text-align:center}
+.saco-painel{position:sticky;top:86px;background:var(--creme);border-radius:30px;border:3px solid var(--marrom);box-shadow:0 8px 0 var(--marrom);padding:20px}
+.saco-wrap{position:relative;width:min(240px,70%);margin:-6px auto 8px}
+.saco-wrap svg{width:100%;height:auto;display:block;overflow:visible}
+.saco-wrap .qtd{position:absolute;right:-6px;top:22%;background:var(--verde-esc);color:#fff;font-family:var(--tit);font-size:1.3rem;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:3px solid var(--creme);transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.saco-wrap .qtd.on{transform:scale(1)}
+.cai{animation:cai .55s cubic-bezier(.4,1.6,.6,1) both}
+@keyframes cai{from{transform:translateY(-120px) rotate(-25deg);opacity:0}to{transform:none;opacity:1}}
+.pula{animation:pula .45s}
+@keyframes pula{30%{transform:scale(1.05,.94)}60%{transform:scale(.97,1.04)}}
+.lista{list-style:none;display:grid;gap:6px;margin:6px 0 14px;font-size:1rem}
+.lista li{display:flex;justify-content:space-between;gap:10px;border-bottom:1.5px dashed var(--kraft);padding-bottom:5px}
+.lista li b{font-family:var(--tit);font-weight:400;color:var(--verde-esc);font-size:1.15rem}
+.vazio{font-size:.98rem;color:var(--marrom);text-align:center;margin-bottom:12px}
+.campo{display:grid;gap:6px;margin-bottom:12px}
+.campo>span,.legenda{font-weight:600;font-size:.98rem}
+.campo input,.campo textarea{width:100%;min-width:0;border:2px solid var(--marrom);border-radius:14px;padding:10px 12px;background:#fff;min-height:46px}
+.campo textarea{min-height:64px;resize:vertical}
+.horas{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.horas button{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--marrom);background:#fff;font-weight:600;cursor:pointer;font-size:.95rem}
+.horas button[aria-pressed=true]{background:var(--verde-esc);border-color:var(--verde-esc);color:#fff}
+.saco-painel .btn{width:100%}
+.alt{display:block;text-align:center;margin-top:12px;font-weight:600;font-size:.98rem}
+
+/* potes */
+.potes{background:var(--creme-2)}
+.potes-topo{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.setas{display:flex;gap:10px}
+.setas button{width:52px;height:52px;border-radius:50%;border:2px solid var(--marrom);background:var(--creme);cursor:pointer;font-size:1.4rem;color:var(--marrom);box-shadow:0 4px 0 var(--marrom)}
+.setas button:disabled{opacity:.35}
+.carrossel{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*20px)/4);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin-top:30px;padding:6px 2px 18px;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.pote{scroll-snap-align:start;background:var(--laranja);border-radius:28px 28px 22px 22px;padding:16px;color:var(--marrom-esc);border:2px solid var(--marrom);box-shadow:0 6px 0 var(--marrom);min-width:0}
+.pote img{width:100%;aspect-ratio:244/240;object-fit:cover;border-radius:18px;transition:transform .5s}
+.pote:hover img{transform:rotate(-3deg) scale(1.04)}
+.pote h3{color:var(--marrom-esc);margin:12px 0 4px;font-size:1.35rem}
+.pote p{font-size:.98rem;line-height:1.45}
+.pote button{margin-top:12px;width:100%;min-height:46px;border-radius:999px;border:0;background:var(--marrom);color:var(--creme);font-weight:600;cursor:pointer}
+
+/* ofertas */
+.ofertas{background:var(--verde-esc);color:var(--creme);overflow:hidden}
+.ofertas h2{color:var(--creme)}
+.ofertas .lead{color:#EAF4DD}
+.ofertas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.oferta{background:var(--creme);color:var(--marrom-esc);border-radius:26px;padding:20px;position:relative;transform:rotate(var(--r,0deg));transition:transform .3s;box-shadow:0 6px 0 #284a14}
+.oferta:hover{transform:rotate(0) translateY(-4px)}
+.oferta .tag{display:inline-block;background:var(--sol);font-weight:700;font-size:.85rem;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.oferta h3{font-size:1.3rem;margin-bottom:6px}
+.oferta p{font-size:.97rem;line-height:1.5}
+.ofertas .nota{margin-top:26px;font-size:.98rem;color:#EAF4DD}
+.ofertas .btn{margin-top:18px}
+
+/* onde */
+.onde-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.onde-grid>*{min-width:0}
+.mapa{border-radius:30px;overflow:hidden;border:3px solid var(--marrom);box-shadow:0 8px 0 var(--marrom);background:#F7E3C3}
+.mapa svg{width:100%;height:auto;display:block}
+.pin-pula{animation:pinp 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes pinp{50%{transform:translateY(-8px)}}
+.endereco{font-size:1.15rem;font-weight:500;margin:12px 0 18px;display:flex;gap:8px;align-items:flex-start}
+.endereco svg{width:24px;height:24px;flex:none;margin-top:2px;color:var(--laranja-esc)}
+.semana{list-style:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0 22px}
+.semana li{text-align:center;background:#fff;border:2px solid var(--creme-2);border-radius:14px;padding:8px 2px;font-size:.85rem;line-height:1.25}
+.semana li b{display:block;font-family:var(--tit);font-weight:400;font-size:1.05rem;color:var(--marrom)}
+.semana li.hoje{background:var(--laranja);border-color:var(--marrom);color:var(--marrom-esc)}
+.contatos{display:flex;flex-wrap:wrap;gap:12px}
+
+/* rodapé */
+.rodape{background:var(--marrom-esc);color:var(--creme);padding:56px 0 40px;text-align:center}
+.rodape .marca-rod{width:200px;margin:0 auto 18px;background:var(--laranja);border-radius:20px;padding:10px 14px}
+.rodape .marca-rod svg{width:100%;height:auto;display:block}
+.rodape p{font-size:.98rem;opacity:.92}
+.rodape .links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:14px 0}
+.rodape a{text-decoration:underline;text-underline-offset:3px}
+.credito{margin-top:16px;font-size:.9rem;opacity:.8}
+.divisor{display:block;width:100%;height:46px}
+
+.barra-cel{display:none}
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+[data-rv].in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+ .itens{grid-template-columns:1fr 1fr}
+ .pedido-grid{grid-template-columns:1fr}
+ .saco-painel{position:relative;top:0}
+ .ofertas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .carrossel{grid-auto-columns:calc((100% - 2*20px)/3)}
+}
+@media (max-width:900px){
+ .panino{display:inline-flex}
+ .nav{position:fixed;inset:70px 0 auto 0;flex-direction:column;align-items:stretch;background:var(--creme);border-bottom:3px solid var(--marrom);padding:12px 20px 22px;gap:4px;transform:translateY(-120%);transition:transform .35s;z-index:49;box-shadow:var(--sombra)}
+ .nav.aberto{transform:none}
+ .nav a{font-size:1.15rem;padding:14px 12px;border-bottom:1.5px dashed var(--kraft);border-radius:0}
+ .hero-grid,.p101-grid,.onde-grid{grid-template-columns:1fr}
+ .p101-grid>div:first-child{order:2}
+ .hero{min-height:0}
+ .foto-pastel{width:min(440px,86%);margin-top:44px}
+ .etiqueta{left:auto;right:-4%;top:-14%}
+}
+@media (max-width:640px){
+ body{font-size:17px}
+ .secao{padding:70px 0}
+ .marca{width:118px}
+ .itens{grid-template-columns:1fr}
+ .ofertas-grid{grid-template-columns:1fr}
+ .carrossel{grid-auto-columns:calc((100% - 14px)/1.25);gap:14px}
+ .hero-grid{padding-bottom:96px;gap:26px}
+ .hero .acoes .btn{flex:1 1 220px}
+ .etiqueta{width:88px;height:88px;font-size:.95rem;right:-2%;top:-16%}
+ .coxinha-voa{right:2%;bottom:-14%;width:22%}
+ .semana li{font-size:.75rem}
+ .semana li b{font-size:.92rem}
+ .barra-cel{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,244,226,.97);border-top:2px solid var(--marrom)}
+ .barra-cel .btn{min-height:50px;padding:10px 12px;font-size:.98rem}
+ body.menu-aberto .barra-cel{display:none}
+ .rodape{padding-bottom:110px}
+}
+@media (max-width:360px){
+ .idioma button{min-width:40px}
+ .marca{width:100px}
+ .dir{gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ [data-rv]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs><clipPath id="borda-pastel" clipPathUnits="objectBoundingBox"><path d="{{BORDA}}"/></clipPath><clipPath id="gota" clipPathUnits="objectBoundingBox"><path d="M.5 0 C.62 .2 1 .42 1 .68 A.5 .36 0 0 1 0 .68 C0 .42 .38 .2 .5 0Z"/></clipPath></defs>
+</svg>
+
+<header class="topo">
+ <div class="wrap">
+  <a href="#topo" class="marca" aria-label="Kactus pastelaria, back to top">{{MARCA}}</a>
+  <nav class="nav" id="menu" aria-label="Main">
+   <a href="#pastel101" data-t="nav1">What's a pastel?</a>
+   <a href="#pedido" data-t="nav2">Order for pickup</a>
+   <a href="#potes" data-t="nav3">Dessert pots</a>
+   <a href="#onde" data-t="nav4">Find us</a>
+  </nav>
+  <div class="dir">
+   <div class="idioma" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+   </div>
+   <button class="panino" id="panino" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+  </div>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero" id="hero">
+ <svg class="ceu" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+   <linearGradient id="g-ceu" x1="0" y1="0" x2="0" y2="1"><stop class="st1" offset="0"/><stop class="st2" offset=".55"/><stop class="st3" offset="1"/></linearGradient>
+  </defs>
+  <rect width="1440" height="720" fill="url(#g-ceu)"/>
+  <g id="estrelas" opacity="0" fill="#FFF4E2">
+   <circle cx="120" cy="80" r="2"/><circle cx="260" cy="150" r="1.6"/><circle cx="420" cy="60" r="2.2"/><circle cx="560" cy="130" r="1.4"/><circle cx="700" cy="50" r="2"/><circle cx="860" cy="110" r="1.6"/><circle cx="980" cy="40" r="2.2"/><circle cx="1110" cy="140" r="1.5"/><circle cx="1260" cy="70" r="2"/><circle cx="1380" cy="160" r="1.6"/><circle cx="330" cy="240" r="1.3"/><circle cx="1180" cy="250" r="1.3"/>
+  </g>
+  <g id="sol" transform="translate(220 300)">
+   <circle r="62" fill="#FFD23F" opacity=".25"/>
+   <circle r="44" fill="#FFD23F"/>
+   <g stroke="#FFD23F" stroke-width="8" stroke-linecap="round">
+    <path d="M0 -62 V-80"/><path d="M0 62 V80"/><path d="M-62 0 H-80"/><path d="M62 0 H80"/><path d="M44 -44 L57 -57"/><path d="M-44 -44 L-57 -57"/><path d="M44 44 L57 57"/><path d="M-44 44 L-57 57"/>
+   </g>
+  </g>
+  <g id="lua" opacity="0" transform="translate(1180 150)"><circle r="40" fill="#FFF4E2"/><circle cx="16" cy="-10" r="36" fill="#2A1438"/></g>
+  <g id="nuvens" fill="#FFF7EA" opacity=".95">
+   <path class="nuvem" d="M0 70 a22 22 0 0 1 20 -27 a30 30 0 0 1 55 -5 a20 20 0 0 1 25 22 a15 15 0 0 1 -3 10z"/>
+   <path class="nuvem n2" d="M0 120 a18 18 0 0 1 16 -22 a25 25 0 0 1 46 -4 a16 16 0 0 1 20 18 a12 12 0 0 1 -2 8z"/>
+  </g>
+  <path d="M0 560 C220 500 420 540 640 510 C860 480 1080 530 1440 490 V720 H0Z" fill="#E7782A" opacity=".75"/>
+  <path d="M0 610 C260 570 520 610 780 585 C1020 562 1240 600 1440 575 V720 H0Z" fill="#D9661A"/>
+  <g class="balanca" fill="#76AE3E" stroke="#3F6E22" stroke-width="5" stroke-linejoin="round">
+   <path d="M1290 610 V470 a20 20 0 0 1 40 0 V610z"/><path d="M1290 545 h-26 a14 14 0 0 1 -14 -14 v-34 a12 12 0 0 1 24 0 v24 h16z"/><path d="M1330 525 h22 v-32 a12 12 0 0 1 24 0 v42 a14 14 0 0 1 -14 14 h-32z"/>
+  </g>
+  <g class="balanca" style="animation-delay:-2s" fill="#76AE3E" stroke="#3F6E22" stroke-width="4" stroke-linejoin="round">
+   <path d="M86 628 V548 a14 14 0 0 1 28 0 V628z"/><path d="M86 590 h-16 a10 10 0 0 1 -10 -10 v-22 a8 8 0 0 1 16 0 v16 h10z"/>
+  </g>
+  <path d="M1160 640 l-30 -50 l40 36 l6 -64 l14 64 l32 -40 l-18 54z" fill="#76AE3E" stroke="#3F6E22" stroke-width="4" stroke-linejoin="round"/>
+ </svg>
+ <div class="wrap hero-grid">
+  <div>
+   <div class="logo-grande" data-rv>{{MARCA}}</div>
+   <h1 data-rv style="--d:.08s" data-t="h1">Brazilian pastel, right on the Liffey.</h1>
+   <p class="lead" data-rv style="--d:.14s" data-t="lead">Pastel, coxinha, empada, açaí and dessert pots, the way they do it at a feira in Brazil. Open every day from 2pm to 10pm at 5 Ormond Quay Upper.</p>
+   <div class="status" id="status" data-rv style="--d:.2s" aria-live="polite"><span class="luz"></span><span id="status-txt">Open every day, 2pm to 10pm</span></div>
+   <div class="acoes" data-rv style="--d:.26s">
+    <a class="btn btn-marrom" href="#pedido" data-track="hero_pedido">{{BAG}}<span data-t="cta1">Fill your Kactus bag</span></a>
+    <a class="btn btn-claro" href="https://deliveroo.ie/menu/dublin/dublin-1/kactus-pastelaria-d7" target="_blank" rel="noopener" data-track="hero_deliveroo">{{ROO}}<span data-t="cta2">Delivery on Deliveroo</span></a>
+   </div>
+   <div class="selos" data-rv style="--d:.32s">
+    <span class="selo"><b>4.9</b><span class="estrelas-g" aria-hidden="true">★★★★★</span><span data-t="selo1">on Google</span></span>
+    <span class="selo" data-t="selo2">Dublin 7, by Grattan Bridge</span>
+   </div>
+  </div>
+  <div class="foto-pastel" data-rv style="--d:.15s">
+   <div class="moldura">
+    <div class="recorte"><img src="img/pastel-queijo.jpg" width="1150" height="840" alt="Two golden pastéis broken open with melted cheese stretching out" fetchpriority="high"></div>
+    <div class="brilho"></div>
+   </div>
+   <div class="etiqueta" data-t="etiqueta">Extra cheese? Sim!</div>
+   <div class="coxinha-voa"><img src="img/coxinha.jpg" width="250" height="330" alt="A coxinha"></div>
+  </div>
+ </div>
+ <svg class="chao" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="height:60px;width:100%"><path d="M0 30 C240 10 480 44 720 26 C960 8 1200 40 1440 22 V60 H0Z" fill="#6A2C0C"/><path d="M300 30 q30 -24 60 0z M1000 22 q26 -20 52 0z" fill="#A2512A"/></svg>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="trilho">
+ <span>Pastel</span><span>Coxinha</span><span>Empada</span><span>Açaí completo</span><span>Brigadeiro</span><span>Guaraná</span><span data-t="faixa">Open every day</span><span>Ormond Quay</span>
+ <span>Pastel</span><span>Coxinha</span><span>Empada</span><span>Açaí completo</span><span>Brigadeiro</span><span>Guaraná</span><span data-t="faixa">Open every day</span><span>Ormond Quay</span>
+</div></div>
+
+<section class="secao p101" id="pastel101">
+ <div class="wrap p101-grid">
+  <div data-rv>
+   <div class="palco">
+    <svg id="pastel-svg" viewBox="0 0 440 260" role="img" aria-label="A pastel being pulled apart, with cheese stretching between the halves">
+     <defs>
+      <radialGradient id="g-massa" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#F8C76A"/><stop offset=".7" stop-color="#E9A445"/><stop offset="1" stop-color="#C97E2A"/></radialGradient>
+     </defs>
+     <ellipse cx="220" cy="236" rx="170" ry="14" fill="#6A2C0C" opacity=".14"/>
+     <g id="queijo" stroke="#FFD866" stroke-linecap="round" fill="none"></g>
+     <g id="metade-e">
+      <path d="M40 70 Q40 50 60 50 H214 L204 84 L218 116 L202 148 L216 182 L208 212 H60 Q40 212 40 192Z" fill="url(#g-massa)" stroke="#B5701F" stroke-width="3" stroke-linejoin="round"/>
+      <g fill="#FCD991" opacity=".75"><circle cx="78" cy="88" r="7"/><circle cx="112" cy="120" r="5"/><circle cx="90" cy="160" r="8"/><circle cx="150" cy="80" r="5"/><circle cx="160" cy="170" r="6"/><circle cx="132" cy="146" r="4"/><circle cx="182" cy="110" r="5"/></g>
+      <path d="M50 62 H200 M50 200 H200" stroke="#C17A26" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+     </g>
+     <g id="metade-d">
+      <path d="M226 50 H380 Q400 50 400 70 V192 Q400 212 380 212 H232 L240 182 L226 148 L242 116 L228 84Z" fill="url(#g-massa)" stroke="#B5701F" stroke-width="3" stroke-linejoin="round"/>
+      <g fill="#FCD991" opacity=".75"><circle cx="300" cy="90" r="6"/><circle cx="350" cy="130" r="8"/><circle cx="270" cy="150" r="5"/><circle cx="330" cy="180" r="5"/><circle cx="370" cy="84" r="4"/><circle cx="290" cy="196" r="4"/></g>
+      <path d="M240 62 H390 M240 200 H390" stroke="#C17A26" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+     </g>
+     <g id="vapor" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0">
+      <path d="M200 40 q-10 -14 0 -26 q10 -12 0 -24"/><path d="M234 36 q10 -14 0 -26 q-10 -12 0 -24"/>
+     </g>
+    </svg>
+    <div class="puxar">
+     <label for="puxa" data-t="puxa">Pull it apart</label>
+     <input type="range" id="puxa" min="0" max="100" value="0">
+    </div>
+    <p class="dica" data-t="dica">Drag the slider and watch the cheese stretch.</p>
+   </div>
+  </div>
+  <div>
+   <span class="olho" data-rv data-t="p101olho">Pastel 101</span>
+   <h2 data-rv style="--d:.06s" data-t="p101h">New to Brazilian snacks? Start here.</h2>
+   <p class="lead" data-rv data-t="p101p" style="--d:.1s;margin-top:12px">If you grew up in Brazil, you know the smell of a pastelaria. If you didn't, here's what's on the counter.</p>
+   <div class="glossario">
+    <div class="verbete" data-rv style="--d:.12s"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="40" height="26" rx="6" fill="#E9A445" stroke="#B5701F" stroke-width="2.5"/><circle cx="15" cy="22" r="3" fill="#FCD991"/><circle cx="30" cy="28" r="3.5" fill="#FCD991"/></svg></span><div><b>Pastel</b><i data-t="v1i">say "pas-TEL"</i><p data-t="v1">Thin dough, filled, sealed and fried until it bubbles. Crispy outside, hot and soft inside.</p></div></div>
+    <div class="verbete" data-rv style="--d:.16s"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 C30 14 40 22 40 31 A16 16 0 0 1 8 31 C8 22 18 14 24 4Z" fill="#D98A35" stroke="#A3601E" stroke-width="2.5"/></svg></span><div><b>Coxinha</b><i data-t="v2i">say "ko-SHEEN-ya"</i><p data-t="v2">The teardrop-shaped snack, breaded and fried, traditionally filled with shredded chicken.</p></div></div>
+    <div class="verbete" data-rv style="--d:.2s"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 H42 L38 40 H10Z" fill="#8E5A2B" stroke="#5E3815" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="24" cy="21" rx="18" ry="7" fill="#5B1F55"/><circle cx="16" cy="18" r="4" fill="#F4E4A1"/><path d="M27 14 l5 -4 l3 6z" fill="#E2343B"/></svg></span><div><b>Açaí</b><i data-t="v3i">say "ah-sah-EE"</i><p data-t="v3">Frozen açaí berry, served thick like ice cream. Ours comes "completo", with banana, strawberries and toppings.</p></div></div>
+    <div class="verbete" data-rv style="--d:.24s"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="6" width="20" height="36" rx="4" fill="#2E8B3E" stroke="#1D5E28" stroke-width="2.5"/><rect x="14" y="17" width="20" height="12" fill="#E2343B"/></svg></span><div><b>Guaraná</b><p data-t="v4">Brazil's favourite fizzy drink, made with guaraná fruit. It goes with everything above.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<svg class="divisor" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true" style="background:var(--creme)"><path d="M0 46 V30 C120 10 240 40 360 26 C480 12 600 38 720 24 C840 10 960 36 1080 22 C1200 8 1320 34 1440 20 V46Z" fill="#F5852A"/></svg>
+<section class="secao balcao" id="pedido">
+ <div class="wrap">
+  <span class="olho" style="color:var(--marrom-esc)" data-rv data-t="pedolho">Order for pickup</span>
+  <h2 data-rv style="--d:.06s" data-t="pedh">Fill your Kactus bag.</h2>
+  <p class="lead" data-rv data-t="pedp" style="--d:.1s;margin-top:12px">Pick what you fancy, choose when you'll swing by, and your order goes straight to our WhatsApp. Collect it hot at the counter.</p>
+  <div class="pedido-grid">
+   <div class="itens" id="itens">
+    <article class="item" data-rv data-id="pastel">
+     <div class="ft pastel"><img src="img/pasteis-cesta.jpg" width="690" height="425" alt="Two golden pastéis in a basket"></div>
+     <h3>Pastel</h3>
+     <p data-t="i1">Big, crispy and bubbly. Tell us your filling in the note, or just ask at the counter.</p>
+     <label class="chk"><input type="checkbox" id="extra-queijo"><span data-t="i1x">Extra cheese (extra de queijo)</span></label>
+     <div class="passo"><button type="button" data-menos aria-label="One less pastel">−</button><output>0</output><button type="button" data-mais aria-label="One more pastel">+</button></div>
+    </article>
+    <article class="item" data-rv style="--d:.06s" data-id="coxinha">
+     <div class="ft"><img src="img/pastel-coxinha.jpg" width="980" height="550" alt="A pastel cut open next to a crispy coxinha" style="object-position:80% 50%"></div>
+     <h3>Coxinha</h3>
+     <p data-t="i2">The golden teardrop. Great on its own, better in twos.</p>
+     <div class="passo"><button type="button" data-menos aria-label="One less coxinha">−</button><output>0</output><button type="button" data-mais aria-label="One more coxinha">+</button></div>
+    </article>
+    <article class="item" data-rv data-id="empada">
+     <div class="ft"><img src="img/empada.jpg" width="760" height="780" alt="Two empadas, one cut open showing the filling"></div>
+     <h3>Empada</h3>
+     <p data-t="i3">A little Brazilian pie with a crumbly, buttery crust.</p>
+     <div class="passo"><button type="button" data-menos aria-label="One less empada">−</button><output>0</output><button type="button" data-mais aria-label="One more empada">+</button></div>
+    </article>
+    <article class="item" data-rv style="--d:.06s" data-id="acai">
+     <div class="ft"><img src="img/acai.jpg" width="860" height="600" alt="A wooden bowl of açaí topped with banana and strawberries"></div>
+     <h3>Açaí completo</h3>
+     <p data-t="i4">Thick açaí with banana, strawberries and toppings on the side.</p>
+     <div class="passo"><button type="button" data-menos aria-label="One less açaí">−</button><output>0</output><button type="button" data-mais aria-label="One more açaí">+</button></div>
+    </article>
+    <article class="item" data-rv data-id="pote">
+     <div class="ft"><img src="img/pote-brigadeiro.jpg" width="244" height="240" alt="A Kactus dessert pot" id="pote-foto" style="object-fit:contain;background:#F5852A"></div>
+     <h3 data-t="i5h">Dessert pot</h3>
+     <select id="pote-sabor" aria-label="Dessert pot flavour">
+      <option value="Brigadeiro">Brigadeiro</option><option value="Beijinho Cremoso">Beijinho Cremoso</option><option value="Morango com Ninho">Morango com Ninho</option><option value="Prestígio">Prestígio</option><option value="Doce de Leite">Doce de Leite</option>
+     </select>
+     <div class="passo"><button type="button" data-menos aria-label="One less dessert pot">−</button><output>0</output><button type="button" data-mais aria-label="One more dessert pot">+</button></div>
+    </article>
+    <article class="item" data-rv style="--d:.06s" data-id="bebida">
+     <div class="ft" style="display:grid;place-items:center;background:var(--verde)"><svg viewBox="0 0 200 130" width="100%" height="100%" aria-hidden="true"><g transform="translate(40 18)"><rect width="38" height="92" rx="8" fill="#2E8B3E" stroke="#1D5E28" stroke-width="4"/><rect y="34" width="38" height="24" fill="#E2343B"/></g><g transform="translate(84 18)"><rect width="38" height="92" rx="8" fill="#D7262E" stroke="#8E1219" stroke-width="4"/></g><g transform="translate(128 18)"><rect width="38" height="92" rx="8" fill="#F28A1C" stroke="#A85A0B" stroke-width="4"/><rect y="34" width="38" height="24" fill="#6B2C91"/></g></svg></div>
+     <h3 data-t="i6h">A cold drink</h3>
+     <select id="bebida-tipo" aria-label="Drink">
+      <option>Guaraná</option><option>Coca-Cola</option><option>Pepsi</option><option>Fanta</option><option>Fanta Uva</option>
+     </select>
+     <div class="passo"><button type="button" data-menos aria-label="One less drink">−</button><output>0</output><button type="button" data-mais aria-label="One more drink">+</button></div>
+    </article>
+   </div>
+
+   <aside class="saco-painel" aria-label="Your bag" data-rv>
+    <div class="saco-wrap">
+     <svg viewBox="0 0 220 230" aria-hidden="true">
+      <g id="saco">
+       <path d="M36 40 H184 L190 90 H30Z" fill="#9C6A34" stroke="#8C5A26" stroke-width="3" stroke-linejoin="round"/>
+       <g id="dentro"></g>
+       <path d="M30 88 H190 L181 218 Q180 226 171 226 H49 Q40 226 39 218Z" fill="#C99459" stroke="#8C5A26" stroke-width="3" stroke-linejoin="round"/>
+       <path d="M30 88 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9 l8 9 l8 -9" fill="none" stroke="#8C5A26" stroke-width="2.5" stroke-linejoin="round"/>
+       <g transform="translate(82 112) scale(.36)">
+        <path d="M24 30 H132 A13 13 0 0 1 132 56 H92 V140 A14 14 0 0 1 64 140 V56 H24 A13 13 0 0 1 24 30Z" fill="#76AE3E" stroke="#3F6E22" stroke-width="6"/>
+       </g>
+       <text x="110" y="200" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="26" fill="#6A2C0C">KACTUS</text>
+      </g>
+     </svg>
+     <span class="qtd" id="qtd">0</span>
+    </div>
+    <p class="vazio" id="vazio" data-t="vazio">Your bag is empty. Tap + on anything you fancy.</p>
+    <ul class="lista" id="lista"></ul>
+    <span class="legenda" data-t="quando">When will you pick it up?</span>
+    <div class="horas" id="horas" role="group" aria-label="Pickup time"></div>
+    <label class="campo"><span data-t="nome">Your name</span><input id="nome" autocomplete="given-name" data-tp="nomep" placeholder="So we can call you at the counter"></label>
+    <label class="campo"><span data-t="obs">Note (filling, no onion, anything)</span><textarea id="obs" rows="2"></textarea></label>
+    <button class="btn btn-verde" id="enviar" type="button" data-track="pedido_wa">{{WA}}<span data-t="enviar">Send my order on WhatsApp</span></button>
+    <p class="aviso" id="aviso-previa" data-t="aviso">Preview: this button will open the shop's WhatsApp once it's live.</p>
+    <a class="alt" href="https://deliveroo.ie/menu/dublin/dublin-1/kactus-pastelaria-d7" target="_blank" rel="noopener" data-track="pedido_deliveroo" data-t="alt">Rather have it delivered? Order on Deliveroo</a>
+   </aside>
+  </div>
+ </div>
+</section>
+<svg class="divisor" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true" style="background:var(--creme-2)"><path d="M0 0 V16 C120 36 240 6 360 20 C480 34 600 8 720 22 C840 36 960 10 1080 24 C1200 38 1320 12 1440 26 V0Z" fill="#F5852A"/></svg>
+
+<section class="secao potes" id="potes">
+ <div class="wrap">
+  <div class="potes-topo">
+   <div>
+    <span class="olho" data-rv data-t="potolho">Something sweet</span>
+    <h2 data-rv style="--d:.06s" data-t="poth">Five dessert pots, five Brazilian classics.</h2>
+   </div>
+   <div class="setas"><button type="button" id="ant" aria-label="Previous">‹</button><button type="button" id="prox" aria-label="Next">›</button></div>
+  </div>
+  <div class="carrossel" id="carrossel">
+   <article class="pote"><img src="img/pote-brigadeiro.jpg" width="244" height="240" alt="Brigadeiro dessert pot"><h3>Brigadeiro</h3><p data-t="pt1">Brazil's chocolate fudge, in creamy layers.</p><button type="button" data-pote="Brigadeiro" data-t="poteadd">Add to my bag</button></article>
+   <article class="pote"><img src="img/pote-beijinho.jpg" width="244" height="240" alt="Beijinho dessert pot"><h3>Beijinho Cremoso</h3><p data-t="pt2">The coconut one. "Beijinho" means "little kiss".</p><button type="button" data-pote="Beijinho Cremoso" data-t="poteadd">Add to my bag</button></article>
+   <article class="pote"><img src="img/pote-morango-ninho.jpg" width="244" height="240" alt="Morango com Ninho dessert pot"><h3>Morango com Ninho</h3><p data-t="pt3">Strawberries with Ninho milk cream, a Brazilian childhood favourite.</p><button type="button" data-pote="Morango com Ninho" data-t="poteadd">Add to my bag</button></article>
+   <article class="pote"><img src="img/pote-prestigio.jpg" width="244" height="240" alt="Prestígio dessert pot"><h3>Prestígio</h3><p data-t="pt4">Chocolate and coconut, named after the famous Brazilian bar.</p><button type="button" data-pote="Prestígio" data-t="poteadd">Add to my bag</button></article>
+   <article class="pote"><img src="img/pote-doce-de-leite.jpg" width="244" height="240" alt="Doce de Leite dessert pot"><h3>Doce de Leite</h3><p data-t="pt5">Slow-cooked milk caramel, soft and golden.</p><button type="button" data-pote="Doce de Leite" data-t="poteadd">Add to my bag</button></article>
+  </div>
+ </div>
+</section>
+
+<section class="secao ofertas" id="ofertas">
+ <div class="wrap">
+  <span class="olho" style="color:var(--sol)" data-rv data-t="ofolho">Deals</span>
+  <h2 data-rv style="--d:.06s" data-t="ofh">There's nearly always a deal on.</h2>
+  <p class="lead" data-rv data-t="ofp" style="--d:.1s;margin-top:12px">We post a new one on Instagram almost every week. A few we've run lately:</p>
+  <div class="ofertas-grid">
+   <div class="oferta" data-rv style="--r:-2deg"><span class="tag" data-t="o1t">Tue to Thu</span><h3 data-t="o1h">Combo days</h3><p data-t="o1">Pastel, coxinha and a can, or two coxinhas and a Guaraná, midweek.</p></div>
+   <div class="oferta" data-rv style="--r:1.5deg;--d:.06s"><span class="tag" data-t="o2t">Sunday</span><h3>Super Combo</h3><p data-t="o2">A pastel, an extra, a drink and a bombom, on a Sunday special.</p></div>
+   <div class="oferta" data-rv style="--r:-1deg;--d:.12s"><span class="tag" data-t="o3t">Any pastel</span><h3 data-t="o3h">Free soft drink</h3><p data-t="o3">Buy any pastel from the menu and the can's on us.</p></div>
+   <div class="oferta" data-rv style="--r:2deg;--d:.18s"><span class="tag" data-t="o4t">17 March</span><h3 data-t="o4h">Saint Patrick's coxinha</h3><p data-t="o4">Because a Brazilian place in Dublin celebrates both.</p></div>
+  </div>
+  <p class="nota" data-t="ofnota">Deals change every week, so check this week's before you come.</p>
+  <a class="btn btn-claro" href="https://www.instagram.com/kactuspastelaria/" target="_blank" rel="noopener" data-track="ofertas_ig">{{IG}}<span data-t="ofbtn">See this week's deal</span></a>
+ </div>
+</section>
+
+<section class="secao onde" id="onde">
+ <div class="wrap onde-grid">
+  <div class="mapa" data-rv>
+   <svg viewBox="0 0 600 420" role="img" aria-label="Map: Kactus on Ormond Quay Upper, by Grattan Bridge, across the River Liffey from Temple Bar">
+    <rect width="600" height="420" fill="#F7E3C3"/>
+    <g fill="#EED2A8"><rect x="20" y="20" width="150" height="110" rx="12"/><rect x="190" y="20" width="110" height="110" rx="12"/><rect x="330" y="20" width="250" height="110" rx="12"/><rect x="20" y="300" width="200" height="100" rx="12"/><rect x="250" y="300" width="130" height="100" rx="12"/><rect x="410" y="300" width="170" height="100" rx="12"/></g>
+    <path d="M0 180 C150 168 300 196 450 184 C520 178 560 182 600 180 V250 C560 252 520 248 450 254 C300 266 150 238 0 250Z" fill="#7CC3E0"/>
+    <path d="M0 214 C150 202 300 230 450 218 C520 212 560 216 600 214" stroke="#A9DBEE" stroke-width="3" fill="none" stroke-dasharray="14 12"/>
+    <rect x="300" y="150" width="56" height="120" rx="6" fill="#E2C59A" stroke="#B8935E" stroke-width="2"/>
+    <path d="M300 20 H356 V150 M300 270 V400 M356 270 V400" stroke="#fff" stroke-width="8" fill="none" opacity=".7"/>
+    <text x="328" y="96" text-anchor="middle" font-family="Rubik, sans-serif" font-size="14" font-weight="600" fill="#6A2C0C" transform="rotate(-90 328 96)">Capel St</text>
+    <text x="328" y="215" text-anchor="middle" font-family="Rubik, sans-serif" font-size="12" font-weight="600" fill="#6A2C0C">Grattan</text>
+    <text x="328" y="230" text-anchor="middle" font-family="Rubik, sans-serif" font-size="12" font-weight="600" fill="#6A2C0C">Bridge</text>
+    <text x="120" y="226" font-family="Lilita One, sans-serif" font-size="22" fill="#2F7FA3" data-t="rio">River Liffey</text>
+    <text x="470" y="356" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="22" fill="#A2512A">Temple Bar</text>
+    <text x="34" y="160" font-family="Rubik, sans-serif" font-size="14" font-weight="600" fill="#6A2C0C">Ormond Quay Upper</text>
+    <g class="pin-pula">
+     <path d="M250 158 c-22 0 -38 -16 -38 -36 c0 -26 38 -62 38 -62 s38 36 38 62 c0 20 -16 36 -38 36z" fill="#F5852A" stroke="#6A2C0C" stroke-width="4"/>
+     <g transform="translate(232 92) scale(.22)"><path d="M24 30 H132 A13 13 0 0 1 132 56 H92 V140 A14 14 0 0 1 64 140 V56 H24 A13 13 0 0 1 24 30Z" fill="#76AE3E" stroke="#3F6E22" stroke-width="8"/></g>
+    </g>
+    <rect x="200" y="164" width="100" height="26" rx="13" fill="#6A2C0C"/>
+    <text x="250" y="182" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="16" fill="#FFF4E2">KACTUS</text>
+   </svg>
+  </div>
+  <div>
+   <span class="olho" data-rv data-t="ondeolho">Find us</span>
+   <h2 data-rv style="--d:.06s" data-t="ondeh">On the quay, by Grattan Bridge.</h2>
+   <p class="endereco" data-rv style="--d:.1s">{{PIN}} 5 Ormond Quay Upper, Dublin 7, D07 N8XT</p>
+   <p data-rv style="--d:.12s" data-t="ondep">On the north side of the Liffey, a few steps from Capel Street. Temple Bar is just across the bridge.</p>
+   <ul class="semana" id="semana" data-rv style="--d:.16s" aria-label="Opening hours"></ul>
+   <div class="contatos" data-rv style="--d:.2s">
+    <a class="btn btn-marrom" href="https://www.google.com/maps/dir/?api=1&destination=Kactus+pastelaria+BR+5+Ormond+Quay+Upper+Dublin" target="_blank" rel="noopener" data-track="rota">{{PIN}}<span data-t="rota">Directions</span></a>
+    <a class="btn btn-claro" href="tel:+353830930127" data-track="ligar">{{TEL}}<span>083 093 0127</span></a>
+    <a class="btn btn-claro" href="https://www.instagram.com/kactuspastelaria/" target="_blank" rel="noopener" data-track="ig">{{IG}}<span>@kactuspastelaria</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape">
+ <div class="marca-rod">{{MARCA}}</div>
+ <p data-t="rod1">Kactus pastelaria · 5 Ormond Quay Upper, Dublin 7 · Every day, 2pm to 10pm</p>
+ <div class="links"><a href="https://www.instagram.com/kactuspastelaria/" target="_blank" rel="noopener">Instagram</a><a href="https://deliveroo.ie/menu/dublin/dublin-1/kactus-pastelaria-d7" target="_blank" rel="noopener">Deliveroo</a><a href="tel:+353830930127">083 093 0127</a></div>
+ <p class="credito"><span data-t="cred">Website by</span> <a href="https://instagram.com/sentiero.ai" target="_blank" rel="noopener">Sentiero AI</a></p>
+</footer>
+
+<div class="barra-cel">
+ <a class="btn btn-verde" href="#pedido" data-track="cel_pedido">{{BAG}}<span data-t="celped">Order</span></a>
+ <a class="btn btn-marrom" href="https://www.google.com/maps/dir/?api=1&destination=Kactus+pastelaria+BR+5+Ormond+Quay+Upper+Dublin" target="_blank" rel="noopener" data-track="cel_rota">{{PIN}}<span data-t="rota">Directions</span></a>
+</div>
+
+<script>
+(function(){"use strict";
+var WHATSAPP_NUMBER = "";  // na versão final: "353830930127" (confirmar com a Kactus)
+var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+function wa(t){return "https://wa.me/"+WHATSAPP_NUMBER+(t?"?text="+encodeURIComponent(t):"")}
+function track(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}))}catch(x){}}
+var reduz=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(WHATSAPP_NUMBER){$$("#aviso-previa").forEach(function(a){a.hidden=true})}
+
+/* ---------- idioma ---------- */
+var PT={
+ nav1:"O que é pastel?",nav2:"Pedir para retirar",nav3:"Potes",nav4:"Onde fica",
+ h1:"Pastel brasileiro, na beira do Liffey.",
+ lead:"Pastel, coxinha, empada, açaí e potes de sobremesa, do jeito da feira no Brasil. Aberto todos os dias, das 14h às 22h, no 5 Ormond Quay Upper.",
+ cta1:"Montar meu pedido",cta2:"Delivery pelo Deliveroo",selo1:"no Google",selo2:"Dublin 7, na Grattan Bridge",etiqueta:"Extra de queijo? Sim!",faixa:"Aberto todos os dias",
+ puxa:"Abre o pastel",dica:"Arrasta e vê o queijo puxar.",p101olho:"Pastel 101",p101h:"Seu amigo irlandês nunca comeu pastel? Mostra aqui.",
+ p101p:"Quem cresceu no Brasil conhece o cheiro de pastelaria. Para quem não cresceu, aqui está o que tem no balcão.",
+ v1i:"fala-se \"pas-TEL\"",v1:"Massa fina, recheada, fechada e frita até fazer bolhinhas. Crocante por fora, quentinho por dentro.",
+ v2i:"fala-se \"ko-SHEEN-ya\"",v2:"O salgado em formato de gota, empanado e frito, tradicionalmente de frango desfiado.",
+ v3i:"fala-se \"ah-sah-EE\"",v3:"Açaí batido e gelado, grosso como sorvete. O nosso é completo, com banana, morango e acompanhamentos.",
+ v4:"O refrigerante preferido do Brasil, feito com guaraná. Combina com tudo aí em cima.",
+ pedolho:"Pedido para retirar",pedh:"Monte o seu saquinho Kactus.",pedp:"Escolha o que quer, diga a que horas passa aqui e o pedido chega no nosso WhatsApp. É só pegar quentinho no balcão.",
+ i1:"Grande, crocante e bolhudo. Diga o sabor na observação ou escolha no balcão.",i1x:"Extra de queijo",i2:"A gotinha dourada. Uma é bom, duas é melhor.",i3:"A tortinha brasileira de massa amanteigada que esfarela.",i4:"Açaí grosso com banana, morango e acompanhamentos.",i5h:"Pote de sobremesa",i6h:"Uma bebida gelada",
+ vazio:"Seu saquinho está vazio. Toque no + do que quiser.",quando:"Que horas você passa para pegar?",nome:"Seu nome",nomep:"Para a gente te chamar no balcão",obs:"Observação (sabor, sem cebola, o que for)",
+ enviar:"Enviar pedido no WhatsApp",aviso:"Prévia: este botão vai abrir o WhatsApp da loja quando o site estiver no ar.",alt:"Prefere receber em casa? Peça pelo Deliveroo",
+ potolho:"Um docinho",poth:"Cinco potes, cinco clássicos brasileiros.",pt1:"O brigadeiro de sempre, em camadas cremosas.",pt2:"O de coco, beijinho mesmo.",pt3:"Morango com creme de Ninho, gosto de infância.",pt4:"Chocolate com coco, igual ao chocolate famoso.",pt5:"Doce de leite cremoso e dourado.",poteadd:"Pôr no saquinho",
+ ofolho:"Promoções",ofh:"Quase sempre tem promoção.",ofp:"A gente posta uma nova no Instagram quase toda semana. Algumas que já rolaram:",
+ o1t:"Ter a qui",o1h:"Combos no meio da semana",o1:"Pastel, coxinha e lata, ou duas coxinhas e um Guaraná, de terça a quinta.",o2t:"Domingo",o2:"Pastel, um extra, bebida e bombom, num especial de domingo.",o3t:"Qualquer pastel",o3h:"Refri de graça",o3:"Na compra de qualquer pastel do cardápio, a lata é por nossa conta.",o4t:"17 de março",o4h:"Coxinha de Saint Patrick's",o4:"Porque pastelaria brasileira em Dublin comemora as duas coisas.",
+ ofnota:"As promoções mudam toda semana, confira a da semana antes de vir.",ofbtn:"Ver a promoção da semana",
+ rio:"Rio Liffey",ondeolho:"Onde fica",ondeh:"No cais, do lado da Grattan Bridge.",ondep:"No lado norte do Liffey, a poucos passos da Capel Street. Temple Bar fica logo depois da ponte.",rota:"Como chegar",
+ rod1:"Kactus pastelaria · 5 Ormond Quay Upper, Dublin 7 · Todos os dias, das 14h às 22h",cred:"Site feito por",celped:"Pedir"
+};
+var EN={}; $$("[data-t]").forEach(function(e){var k=e.getAttribute("data-t"); if(!(k in EN)) EN[k]=e.textContent});
+$$("[data-tp]").forEach(function(e){EN[e.getAttribute("data-tp")]=e.getAttribute("placeholder")});
+var lang="en";
+function T(k){return (lang==="pt"?PT:EN)[k]||EN[k]||""}
+function setLang(l){
+ lang=l; document.documentElement.lang = l==="pt"?"pt-BR":"en-IE";
+ $$("[data-t]").forEach(function(e){var k=e.getAttribute("data-t"); var v=(l==="pt"?PT[k]:EN[k]); if(v!=null) e.textContent=v});
+ $$("[data-tp]").forEach(function(e){var k=e.getAttribute("data-tp"); e.setAttribute("placeholder", l==="pt"?PT[k]:EN[k])});
+ $$(".idioma button").forEach(function(b){b.setAttribute("aria-pressed", b.getAttribute("data-lang")===l?"true":"false")});
+ try{localStorage.setItem("kactus-lang",l)}catch(x){}
+ relogio(); desenhaLista(); desenhaHoras(); semana();
+}
+$$(".idioma button").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-lang")); track("idioma",{lang:lang})})});
+
+/* ---------- menu ---------- */
+var panino=$("#panino"), menu=$("#menu");
+function fechaMenu(){menu.classList.remove("aberto");panino.setAttribute("aria-expanded","false");document.body.classList.remove("menu-aberto")}
+panino.addEventListener("click",function(){var a=!menu.classList.contains("aberto");menu.classList.toggle("aberto",a);panino.setAttribute("aria-expanded",a?"true":"false");document.body.classList.toggle("menu-aberto",a)});
+$$("#menu a").forEach(function(a){a.addEventListener("click",fechaMenu)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")fechaMenu()});
+
+/* ---------- hora de Dublin e o céu ---------- */
+var ABRE=14, FECHA=22;
+function agoraDublin(){
+ var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Dublin",hour:"2-digit",minute:"2-digit",weekday:"short",hourCycle:"h23"}).formatToParts(new Date());
+ var o={}; p.forEach(function(x){o[x.type]=x.value});
+ var dias=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+ return {h:+o.hour, m:+o.minute, min:(+o.hour)*60+(+o.minute), dia:dias.indexOf(o.weekday)};
+}
+function relogio(){
+ var a=agoraDublin(), hero=$("#hero"), st=$("#status"), tx=$("#status-txt");
+ var aberto=a.min>=ABRE*60 && a.min<FECHA*60;
+ st.classList.toggle("aberto",aberto);
+ var falta=FECHA*60-a.min;
+ if(aberto){ tx.textContent = lang==="pt" ? (falta<=60?"Aberto agora, fecha em "+falta+" min":"Aberto agora, até as 22h") : (falta<=60?"Open now, closing in "+falta+" min":"Open now, until 10pm"); }
+ else if(a.min<ABRE*60){ tx.textContent = lang==="pt"?"Fechado agora, abre hoje às 14h":"Closed now, opens today at 2pm"; }
+ else { tx.textContent = lang==="pt"?"Fechado agora, abre amanhã às 14h":"Closed now, opens tomorrow at 2pm"; }
+ // céu: o sol do logo cruza o céu entre 14h e 22h; de noite, lua e estrelas
+ var noite = a.min>=FECHA*60+30 || a.min<6*60;
+ var tarde = !noite && a.min>=19*60;
+ hero.classList.toggle("noite",noite); hero.classList.toggle("tarde",tarde);
+ var p;
+ if(aberto) p=(a.min-ABRE*60)/((FECHA-ABRE)*60);
+ else if(a.min<ABRE*60) p=-0.12+0.12*Math.max(0,(a.min-6*60))/(8*60);
+ else p=1.05;
+ var x=140+1160*Math.min(Math.max(p,-0.1),1.05), y=420-330*Math.sin(Math.PI*Math.min(Math.max(p,0),1));
+ if(p<0) y=420+(-p)*600;
+ $("#sol").setAttribute("transform","translate("+x.toFixed(0)+" "+y.toFixed(0)+")");
+ $("#sol").style.opacity = noite?0:1;
+ $("#lua").style.opacity = noite?1:0; $("#nuvens").style.opacity = noite?.18:.95; $("#estrelas").style.opacity = noite?1:0;
+}
+relogio(); setInterval(relogio,60000);
+
+/* ---------- Pastel 101: puxar o queijo ---------- */
+var puxa=$("#puxa"), queijo=$("#queijo"), me=$("#metade-e"), md=$("#metade-d"), vapor=$("#vapor");
+var FIOS=[[90,4.5],[112,6],[132,5],[150,7],[170,4]];
+function abre(v){
+ var s=v/100, dx=s*46, rot=s*7;
+ me.setAttribute("transform","translate("+(-dx)+" "+(s*6)+") rotate("+(-rot)+" 214 212)");
+ md.setAttribute("transform","translate("+dx+" "+(s*6)+") rotate("+rot+" 226 212)");
+ var h="";
+ FIOS.forEach(function(f,i){
+  var y=f[0]+s*5, x1=214-dx-2, x2=226+dx+2, sag=s*(10+i*4), w=Math.max(f[1]*(1.15-s*.75),1.2);
+  if(s>0.02) h+='<path d="M'+x1.toFixed(1)+' '+y.toFixed(1)+' Q220 '+(y+sag).toFixed(1)+' '+x2.toFixed(1)+' '+y.toFixed(1)+'" stroke-width="'+w.toFixed(1)+'"/>';
+ });
+ queijo.innerHTML=h; vapor.setAttribute("opacity",(s*1.2).toFixed(2));
+}
+puxa.addEventListener("input",function(){abre(+puxa.value)});
+puxa.addEventListener("change",function(){track("pastel101",{v:puxa.value})});
+abre(0);
+if(!reduz && "IntersectionObserver" in window){
+ var feito=false;
+ new IntersectionObserver(function(es,ob){es.forEach(function(e){if(e.isIntersecting&&!feito){feito=true;ob.disconnect();
+  var t0=null;function passo(t){if(!t0)t0=t;var k=Math.min((t-t0)/1600,1),v=Math.round(70*Math.sin(k*Math.PI/2));puxa.value=v;abre(v);if(k<1)requestAnimationFrame(passo)}
+  setTimeout(function(){requestAnimationFrame(passo)},500)}})},{threshold:.5}).observe($("#pastel-svg"));
+}
+
+/* ---------- saco de pedido ---------- */
+var NOMES={
+ pastel:{en:"Pastel",pt:"Pastel"}, pastelq:{en:"Pastel with extra cheese",pt:"Pastel com extra de queijo"},
+ coxinha:{en:"Coxinha",pt:"Coxinha"}, empada:{en:"Empada",pt:"Empada"}, acai:{en:"Açaí completo",pt:"Açaí completo"},
+ pote:{en:"Dessert pot",pt:"Pote"}, bebida:{en:"",pt:""}
+};
+var carrinho={}; // chave -> {tipo, var, qtd}
+function chave(id){
+ if(id==="pastel") return $("#extra-queijo").checked?"pastelq":"pastel";
+ if(id==="pote") return "pote|"+$("#pote-sabor").value;
+ if(id==="bebida") return "bebida|"+$("#bebida-tipo").value;
+ return id;
+}
+function rotulo(k){
+ var p=k.split("|");
+ if(p[0]==="pote") return (lang==="pt"?"Pote de ":"Dessert pot: ")+p[1];
+ if(p[0]==="bebida") return p[1];
+ return NOMES[p[0]][lang];
+}
+function total(){var n=0;for(var k in carrinho)n+=carrinho[k];return n}
+var FORMAS={
+ pastel:'<rect x="-26" y="-14" width="52" height="28" rx="6" fill="#E9A445" stroke="#B5701F" stroke-width="2.5"/><circle cx="-10" cy="-3" r="3" fill="#FCD991"/><circle cx="9" cy="4" r="3.5" fill="#FCD991"/>',
+ coxinha:'<path d="M0 -20 C6 -10 14 -4 14 5 A14 14 0 0 1 -14 5 C-14 -4 -6 -10 0 -20Z" fill="#D98A35" stroke="#A3601E" stroke-width="2.5"/>',
+ empada:'<ellipse cy="4" rx="18" ry="10" fill="#C98A3E" stroke="#8E5A20" stroke-width="2.5"/><ellipse cy="-2" rx="16" ry="8" fill="#E9B35E" stroke="#8E5A20" stroke-width="2.5"/>',
+ acai:'<path d="M-20 -4 H20 L16 14 H-16Z" fill="#8E5A2B" stroke="#5E3815" stroke-width="2.5"/><ellipse cy="-5" rx="20" ry="6" fill="#5B1F55"/><circle cx="-7" cy="-8" r="3.5" fill="#F4E4A1"/><circle cx="6" cy="-9" r="3" fill="#E2343B"/>',
+ pote:'<rect x="-15" y="-15" width="30" height="30" rx="5" fill="#FFF4E2" stroke="#8C5A26" stroke-width="2.5"/><rect x="-13" y="-2" width="26" height="6" fill="#5A2A12"/><rect x="-13" y="6" width="26" height="6" fill="#F3D9A0"/><circle cy="-10" r="5" fill="#F5852A"/>',
+ bebida:'<rect x="-11" y="-20" width="22" height="40" rx="5" fill="#2E8B3E" stroke="#1D5E28" stroke-width="2.5"/><rect x="-11" y="-6" width="22" height="10" fill="#E2343B"/>'
+};
+var posicoes=[[62,86],[110,88],[158,86],[86,72],[134,70],[58,58],[162,56],[110,54],[84,40],[136,38],[110,26],[66,24],[154,22]];
+function desenhaSaco(novo){
+ var g=$("#dentro"), h="", i=0;
+ for(var k in carrinho){ var tipo=k.split("|")[0]; if(tipo==="pastelq")tipo="pastel";
+  for(var j=0;j<carrinho[k]&&i<posicoes.length;j++,i++){ var p=posicoes[i];
+   h+='<g transform="translate('+p[0]+' '+p[1]+') rotate('+((i*37)%30-15)+')"><g class="'+(novo&&i===total()-1?"cai":"")+'">'+FORMAS[tipo]+'</g></g>'; } }
+ g.innerHTML=h;
+ var q=$("#qtd"), n=total(); q.textContent=n; q.classList.toggle("on",n>0);
+ if(novo&&!reduz){var s=$("#saco");s.classList.remove("pula");void s.getBBox();s.style.transformOrigin="110px 226px";s.classList.add("pula")}
+}
+function desenhaLista(){
+ var ul=$("#lista"), h="";
+ for(var k in carrinho){ if(carrinho[k]>0) h+='<li><span>'+rotulo(k)+'</span><b>×'+carrinho[k]+'</b></li>'; }
+ ul.innerHTML=h; $("#vazio").hidden = total()>0;
+}
+function atualizaPassos(){
+ $$("#itens .item").forEach(function(a){var k=chave(a.getAttribute("data-id")), n=carrinho[k]||0;
+  $("output",a).textContent=n; $("[data-menos]",a).disabled = n===0;});
+}
+function muda(k,d){
+ carrinho[k]=Math.max((carrinho[k]||0)+d,0); if(!carrinho[k]) delete carrinho[k];
+ atualizaPassos(); desenhaLista(); desenhaSaco(d>0); track("saco",{item:k,d:d});
+}
+$$("#itens .item").forEach(function(a){var id=a.getAttribute("data-id");
+ $("[data-mais]",a).addEventListener("click",function(){muda(chave(id),1)});
+ $("[data-menos]",a).addEventListener("click",function(){muda(chave(id),-1)});
+});
+["#extra-queijo","#pote-sabor","#bebida-tipo"].forEach(function(s){$(s).addEventListener("change",atualizaPassos)});
+var FOTO_POTE={"Brigadeiro":"brigadeiro","Beijinho Cremoso":"beijinho","Morango com Ninho":"morango-ninho","Prestígio":"prestigio","Doce de Leite":"doce-de-leite"};
+$("#pote-sabor").addEventListener("change",function(){$("#pote-foto").src="img/pote-"+FOTO_POTE[this.value]+".jpg"});
+$$("[data-pote]").forEach(function(b){b.addEventListener("click",function(){
+ muda("pote|"+b.getAttribute("data-pote"),1);
+ var txt=b.textContent; b.textContent= lang==="pt"?"No saquinho!":"In your bag!"; setTimeout(function(){b.textContent=T("poteadd")},1400);
+})});
+
+/* horários de retirada (só quando está aberto, hora de Dublin) */
+var horaEscolhida=null;
+function hm(min){var h=Math.floor(min/60),m=min%60;return (h<10?"0":"")+h+":"+(m<10?"0":"")+m}
+function desenhaHoras(){
+ var a=agoraDublin(), box=$("#horas"), op=[], amanha=false, ini;
+ if(a.min<ABRE*60){ini=ABRE*60}
+ else if(a.min<FECHA*60-25){ini=Math.ceil((a.min+20)/15)*15; op.push({v:"asap",t:lang==="pt"?"O quanto antes":"As soon as possible"})}
+ else {ini=ABRE*60; amanha=true}
+ if(ini<ABRE*60) ini=ABRE*60;
+ for(var m=ini; m<=FECHA*60-15 && op.length<9; m+= (op.length<3?15:30)){
+  var dia= amanha?(lang==="pt"?"Amanhã ":"Tomorrow "):(a.min<ABRE*60?(lang==="pt"?"Hoje ":"Today "):"");
+  op.push({v:(amanha?"amanha ":"hoje ")+hm(m), t:dia+hm(m)});
+ }
+ box.innerHTML=op.map(function(o){return '<button type="button" data-h="'+o.v+'" aria-pressed="'+(o.v===horaEscolhida)+'">'+o.t+'</button>'}).join("");
+ if(!op.some(function(o){return o.v===horaEscolhida})) horaEscolhida=null;
+ $$("button",box).forEach(function(b){b.addEventListener("click",function(){horaEscolhida=b.getAttribute("data-h");$$("button",box).forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")})})});
+}
+desenhaHoras(); setInterval(desenhaHoras,5*60000);
+
+function mensagem(){
+ var linhas=[], pt=lang==="pt";
+ for(var k in carrinho) linhas.push(carrinho[k]+"x "+rotulo(k));
+ var h=horaEscolhida, quando;
+ if(!h) quando= pt?"assim que der":"as soon as you can";
+ else if(h==="asap") quando= pt?"o quanto antes":"as soon as possible";
+ else { var p=h.split(" "); quando = (p[0]==="amanha"?(pt?"amanhã às ":"tomorrow at "):(pt?"hoje às ":"today at "))+p[1]; }
+ var nome=$("#nome").value.trim(), obs=$("#obs").value.trim();
+ var t = pt ? "Oi, Kactus! Quero fazer um pedido para retirar:\n" : "Hi Kactus! I'd like to order for pickup:\n";
+ t += linhas.join("\n")+"\n";
+ t += (pt?"Retirada: ":"Pickup: ")+quando+"\n";
+ if(nome) t += (pt?"Nome: ":"Name: ")+nome+"\n";
+ if(obs) t += (pt?"Observação: ":"Note: ")+obs+"\n";
+ t += pt ? "(pedido feito pelo site)" : "(sent from the website)";
+ return t;
+}
+$("#enviar").addEventListener("click",function(){
+ if(!total()){ $("#vazio").hidden=false; $("#vazio").textContent = lang==="pt"?"Põe pelo menos um item no saquinho antes de enviar.":"Add at least one thing to your bag first."; $("#itens").scrollIntoView({behavior:reduz?"auto":"smooth",block:"start"}); return; }
+ track("pedido_enviar",{itens:total()});
+ window.open(wa(mensagem()),"_blank","noopener");
+});
+window.__kactusMensagem=mensagem;
+
+/* ---------- carrossel dos potes ---------- */
+var car=$("#carrossel"), ant=$("#ant"), prox=$("#prox");
+function passoCar(){var c=$(".pote",car);return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(car).columnGap||20):300}
+function setas(){ant.disabled=car.scrollLeft<8; prox.disabled=car.scrollLeft+car.clientWidth>=car.scrollWidth-8}
+ant.addEventListener("click",function(){car.scrollBy({left:-passoCar(),behavior:reduz?"auto":"smooth"})});
+prox.addEventListener("click",function(){car.scrollBy({left:passoCar(),behavior:reduz?"auto":"smooth"})});
+car.addEventListener("scroll",setas,{passive:true}); addEventListener("resize",setas); setas();
+
+/* ---------- semana ---------- */
+function semana(){
+ var d= lang==="pt"?["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"]:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"], hoje=agoraDublin().dia;
+ $("#semana").innerHTML=d.map(function(n,i){return '<li class="'+(i===hoje?"hoje":"")+'"><b>'+n+'</b>14–22</li>'}).join("");
+}
+semana();
+
+/* ---------- revelar ao rolar + tracking ---------- */
+if("IntersectionObserver" in window && !reduz){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+ $$("[data-rv]").forEach(function(e){io.observe(e)});
+} else { $$("[data-rv]").forEach(function(e){e.classList.add("in")}); }
+$$("[data-track]").forEach(function(a){a.addEventListener("click",function(){track(a.getAttribute("data-track"))})});
+
+/* idioma inicial: o que a pessoa escolheu antes, ou português se o navegador estiver em português */
+var salvo=null; try{salvo=localStorage.getItem("kactus-lang")}catch(x){}
+var inicial = salvo || (/^pt/i.test(navigator.language||"")?"pt":"en");
+if(inicial!=="en") setLang(inicial);
+})();
+</script>
+</body>
+</html>
