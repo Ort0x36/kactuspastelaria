@@ -5,7 +5,7 @@ import pathlib, math, sys
 HERE = pathlib.Path(__file__).resolve().parent; SITE_DIR = HERE.parent
 sys.path.insert(0, str(HERE))
 from logo import LOGO
-SITE = "https://NOME.vercel.app/"
+SITE = "https://kactuspastelaria.vercel.app/"
 OG_VER = 1
 PREVIEW = True   # noindex enquanto for prévia
 
